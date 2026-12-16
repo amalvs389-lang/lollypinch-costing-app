@@ -22,10 +22,5 @@ jobs:
         with:
           flutter-version: '3.x'
           channel: 'stable'
-          ​- name: Create Android files
-          ​run: flutter create .
-      - name: Get dependencies
-        run: flutter pub get
-
-      - name: Build APK
-        run: flutter build apk --release
+          ​- name: Build APK
+         run: flutter build apk --release
